@@ -1,0 +1,12 @@
+{
+  "name": "mern-202603.20-api",
+  "version": "1.0.0",
+  "description": "-Node js is a javascript runtime.\r -Runtime: A program that runs another program.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "author": "Pasang Sherpa",
+  "license": "ISC"
+}
